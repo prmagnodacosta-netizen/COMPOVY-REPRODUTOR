@@ -1,2 +1,2 @@
 # COMPOVY- Music player
-Aplicativo ficial compovy music player para android
+Aplicativo foicial compovy music player para android
