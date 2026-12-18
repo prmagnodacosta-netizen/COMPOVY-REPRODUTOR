@@ -1,2 +1,2 @@
-# COMPOVY-REMusic player
-Aplicativo oficial compovy music player para android
+# COMPOVY- Music player
+Aplicativo ficial compovy music player para android
